@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio - Shanthal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Shanthal</div>
+      <button class="menu-toggle" id="menu-toggle">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">Acerca de mí</a></li>
+        <li><a href="#skills">Habilidades</a></li>
+        <li><a href="#projects">Proyectos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="hero">
+      <h1>¡Hola! Soy Shanthal</h1>
+      <p>estudiante de desarrollo web frontend con pasión por el diseño elegante y funcional.</p>
+      <p>“La programación no es solo escribir código, es darle vida a las ideas y enseñarle a una máquina a soñar con nosotros.”</p>
+      <a href="#contact" class="btn">¡Contactame!</a>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Acerca de mí -->
+    <section id="about">
+      <h2>Acerca de Mí</h2>
+      <div class="about-container">
+        <img src="shanthal.jpeg" alt="Foto de Shanty" class="profile-pic">
+        <p>
+          Soy una estudiante de desarrollo web frontend con pasión por interfaces modernas, accesibles y atractivas. 
+          Me encanta combinar <strong>diseño</strong> y <strong>código</strong> para crear experiencias digitales únicas y funcionales. 
+        </p>
+      </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="skills">
+      <h2>Mis Habilidades</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" alt="HTML" />
+          <span>HTML5</span>
+          <div class="progress"><div class="progress-bar" data-skill="95"></div></div>
+        </div>
+        <div class="skill">
+          <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" alt="CSS" />
+          <span>CSS3</span>
+          <div class="progress"><div class="progress-bar" data-skill="90"></div></div>
+        </div>
+        <div class="skill">
+          <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" alt="JS" />
+          <span>JavaScript</span>
+          <div class="progress"><div class="progress-bar" data-skill="85"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="projects">
+      <h2>Mis Proyectos</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="triki triki.png" alt="Proyecto 1">
+          <h3>Triki Triki</h3>
+          <p>Juego de triki en el que se puede jugar contra otro jugador o contra la computadora.</p>
+          <a href="http://127.0.0.1:3004/index.html">Ver Proyecto</a>
+        </div>
+        <div class="project-card">
+  <img src="bakugou.png" alt="Proyecto 2">
+  <h3>Pagina web de Bakugou</h3>
+  <p>Pagina web de Bakugou, un lugar para su análisis.</p>
+  <a href="http://127.0.0.1:3002/index.html">Ver Proyecto</a>
+</div>
+        <div class="project-card">
+          <img src="mi primer itento de css y html.png" alt="Proyecto 3">
+          <h3>Primera pagina web</h3>
+          <p>empezando como novata en Css y HTML.</p>
+          <a href="http://127.0.0.1:3004/index.html">Ver Proyecto</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact">
+      <h2>Contáctame</h2>
+      <form id="contact-form">
+        <input type="text" id="name" placeholder="Nombre" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" placeholder="Mensaje" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+  </main>
+<script src="script.js" defer></script>
+</body>
+</html>
+
